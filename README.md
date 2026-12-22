@@ -135,12 +135,4 @@ Cheat Menu for CS 2 with WH,Aimbot,ESP,SkinChanger,Rage,with advanced visuals, l
 ✅ Yes!
 
 ---
-
-## 📋 **System Requirements**
-| **Component** | **Minimum Requirements**                     |
-|---------------|---------------------------------------------|
-| **OS**        | Windows 10/11 (64-bit)                      |
-| **CPU**       | Intel i5 / AMD Ryzen 5+                     |
-| **GPU**       | NVIDIA GTX 1060 / AMD RX 580                |
-| **RAM**       | 8GB+                                        |
-| **Storage**   | 300MB free space                      
+                
