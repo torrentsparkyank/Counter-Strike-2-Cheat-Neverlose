@@ -116,7 +116,7 @@ Cheat Menu for CS 2 with WH,Aimbot,ESP,SkinChanger,Rage,with advanced visuals, l
 
 ## 📥 **How To Install**
 
-1. Download the latest  version (open Releases and download zip archive)
+1. Download the latest  version (open Releases and download zip archive).
 2. Extract the ZIP archive.
 3. Run **Neverlose.exe** as Administrator.
 4. Configure game path if required.
